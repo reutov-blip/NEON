@@ -1,0 +1,94 @@
+{
+ "leerlauf": {
+  "task": 3.9,
+  "script": 0.9,
+  "layout": 0,
+  "style": 0.3,
+  "fps": 0,
+  "drawMs": 0,
+  "layouts": 0,
+  "styles": 3.8
+ },
+ "lauf1x": {
+  "task": 248.3,
+  "script": 92.3,
+  "layout": 0.8,
+  "style": 0.9,
+  "fps": 30,
+  "drawMs": 3.02,
+  "layouts": 7.7,
+  "styles": 29.8
+ },
+ "lauf4x": {
+  "task": 280.5,
+  "script": 122.3,
+  "layout": 1,
+  "style": 0.9,
+  "fps": 30,
+  "drawMs": 4,
+  "layouts": 7.7,
+  "styles": 30
+ },
+ "lauf16x": {
+  "task": 413.9,
+  "script": 252.2,
+  "layout": 1.4,
+  "style": 1.2,
+  "fps": 29.8,
+  "drawMs": 8.23,
+  "layouts": 8,
+  "styles": 30
+ },
+ "overlay": {
+  "task": 2.5,
+  "script": 0.3,
+  "layout": 0,
+  "style": 0.2,
+  "fps": 0,
+  "drawMs": 0,
+  "layouts": 0,
+  "styles": 2.5
+ },
+ "hinterg": {
+  "task": 1.3,
+  "script": 0.6,
+  "layout": 0,
+  "style": 0,
+  "fps": 0,
+  "drawMs": 0,
+  "layouts": 0,
+  "styles": 0
+ },
+ "resume": 45,
+ "lauf4x-akku": {
+  "task": 133.8,
+  "script": 73.8,
+  "layout": 0.8,
+  "style": 0.2,
+  "fps": 20,
+  "drawMs": 3.6,
+  "layouts": 3.8,
+  "styles": 3.8
+ },
+ "lauf4x-hoch": {
+  "task": 584.8,
+  "script": 195.8,
+  "layout": 1.1,
+  "style": 1.9,
+  "fps": 58.1,
+  "drawMs": 3.2,
+  "layouts": 4.5,
+  "styles": 58.1
+ },
+ "hidpi4x": {
+  "task": 547.1,
+  "fps": 27.5,
+  "perFrame": 19.9
+ },
+ "hidpi4x-akku": {
+  "task": 238.9,
+  "fps": 19.8,
+  "perFrame": 12.1
+ },
+ "autoThr": 1
+}

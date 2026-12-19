@@ -1,0 +1,29 @@
+Seed 1 fertig
+Seed 2 fertig
+Seed 3 fertig
+Seed 4 fertig
+Seed 5 fertig
+Seed 6 fertig
+Seed 7 fertig
+Seed 8 fertig
+Seed 9 fertig
+Seed 10 fertig
+Seed 11 fertig
+Seed 12 fertig
+BALANCE v1.1 · 12 Seeds × 300 Tage
+ARSENAL  seltene Waffen 2.5 % · Händler-Käufe 169/Spiel, davon kleine Gangs 61.8 % · Diebstähle 5.4 · Waffenkonvoi-Coups 0.7 · Legendäre im Umlauf 6 · Kampfwert Ø 1.05 (kleine Gangs 1.07) · Waffen-Hitze Ø +0.58/Tag
+STADT    Wahlen 5 (Law & Order 51.7 %) · Presse-Barometer 1.1 · Krisen/Übernahmen/neue Gangs 0 · erster Krieg Median Tag 10 · Top-Gang Blöcke 10.6 %
+ZIELE:
+  ✓ Seltene Waffen (MP/Sturm/Scharfschütze/Spreng/MG) Anteil %: 2.5 (Ziel 1–15) [HART]
+  ✓ Händler: Anteil kleiner Gangs an Käufen %: 61.8 (Ziel 35–80) [HART]
+  ✓ Legendäre Unikate im Umlauf (max. 11, keine Doppelten): 6.0 (Ziel 3–11) [HART]
+  ✓ Kampfwert kleiner Gangs (Pistole = 1,0): 1.07 (Ziel 0.8–1.3) [HART]
+  ✓ Waffen-Hitze Ø je Gang und Tag: 0.58 (Ziel 0–0.6) [HART]
+  ✓ Wahlen pro Spiel: 5.0 (Ziel 3.5–5.5) [HART]
+  ✓ Law-&-Order-Siege %: 51.7 (Ziel 25–80) [HART]
+  ✓ Presse-Barometer-Meldungen pro Spiel: 1.08 (Ziel 0.5–20)
+  ✓ Krisen + Übernahmen + neue Gangs pro Spiel: 0.00 (Ziel 0–5) [HART]
+  ✓ Erster Krieg (Median Tag): 10.0 (Ziel 4–20) [HART]
+  ✓ Kein Durchmarsch: Top-Gang Blöcke %: 10.6 (Ziel 0–18) [HART]
+BALANCE11: alle HART-Ziele ✓
+done11

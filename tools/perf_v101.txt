@@ -1,0 +1,25 @@
+leerlauf   Haupt-Thread    5.7 ms/s · Script      1 · Layout     0 · Style   1.7 · Frames     0/s à 0 ms · Reflows 0/s
+lauf1x     Haupt-Thread    222 ms/s · Script  100.4 · Layout   0.6 · Style     1 · Frames    30/s à 3.26 ms · Reflows 3.7/s
+lauf4x     Haupt-Thread  259.7 ms/s · Script  136.1 · Layout     1 · Style   1.2 · Frames  29.8/s à 4.46 ms · Reflows 4.7/s
+lauf16x    Haupt-Thread  403.3 ms/s · Script  271.1 · Layout   1.5 · Style   1.5 · Frames    30/s à 8.81 ms · Reflows 8/s
+overlay    Haupt-Thread    2.2 ms/s · Script    0.3 · Layout     0 · Style   0.2 · Frames     0/s à 0 ms · Reflows 0/s
+hinterg    Haupt-Thread    1.4 ms/s · Script    0.6 · Layout     0 · Style     0 · Frames     0/s à 0 ms · Reflows 0/s
+Zurück im Vordergrund: 45 Frames in 1,5 s
+lauf4x-akku Haupt-Thread  146.3 ms/s · Script     80 · Layout   0.8 · Style   0.2 · Frames    20/s à 3.87 ms · Reflows 3.7/s
+lauf4x-hoch Haupt-Thread  559.3 ms/s · Script  185.4 · Layout   1.8 · Style     2 · Frames  57.3/s à 3.07 ms · Reflows 4.5/s
+hidpi4x      561.8 ms/s · 27.9 Frames/s · 20.1 ms je Frame
+hidpi4x-akku 251.3 ms/s · 19.8 Frames/s · 12.7 ms je Frame
+Auto-Drosselung auf überlastetem Gerät (70 ms Zusatzlast je Frame): aktiv
+ok   Leerlauf: 5.7 ms/s Haupt-Thread (vorher 994.7), 0 Frames/s (vorher 49.8)
+ok   lauf1x: −78 % Render+Script-Zeit (994.2 → 222 ms/s), Frames 48.6 → 30/s
+ok   lauf4x: −74 % Render+Script-Zeit (989.8 → 259.7 ms/s), Frames 48.8 → 29.8/s
+ok   lauf16x: −59 % Render+Script-Zeit (994.8 → 403.3 ms/s), Frames 48.6 → 30/s
+ok   FPS-Deckel Standard 30: 29.8/s (vorher 48.8)
+ok   Hohe Qualität: 57.3 Frames/s, 559.3 ms/s
+ok   HiDPI-Handy: 84.3 → 20.1 ms je Frame (DPR-Deckel 2), Akku: 12.7 ms
+ok   Auto-Drosselung greift bei dauerhaft zu langsamen Frames
+ok   Akku-Modus: 20 Frames/s, 146.3 ms/s
+ok   Vollbild-Overlay: Karte pausiert (0 Frames/s, 2.2 ms/s, vorher 993.7)
+ok   Hintergrund (document.hidden): 0 Frames/s, 1.4 ms/s
+ok   Nach Rückkehr läuft das Rendern wieder (45 Frames)
+ALLE PERF-SCHWELLEN OK

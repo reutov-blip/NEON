@@ -1,0 +1,61 @@
+BALANCE v1.0 · 16 Spiele × 300 Tage
+KRIEGE  30.1/Spiel · Ergebnisse {"Frieden":265,"Kapitulation":97,"Waffenstillstand":85} · Groll-Kriegserklärungen 20.1/Spiel · Anführer-Rache-Kriege 0.2/Spiel
+KRIEGSDAUER nach höchster Eskalationsstufe (Ø Tage · Median · n):
+  Scharmützel     11.6 · 9 · n=39
+  Fehde           11.6 · 10 · n=175
+  Offener Krieg   11.7 · 11 · n=157
+  Totaler Krieg   12.3 · 12 · n=76
+ANFÜHRER-MORDE durch Feind-Gang: 4 (davon im laufenden Krieg 1) · ohne folgende Kriegserklärung: 0
+GANG-STUFEN am Ende (1–10): 0 / 1 / 3 / 7 / 6 / 20 / 81 / 74 / 11 / 5 · lebende Gangs Ø 13.0 · im Minus 0.0 %
+DIPLOMATIE Paare je Stufe 0–5 (Ende, Summe): 849 / 78 / 36 / 211 / 42 / 32 · Aufstiege 53.1/Spiel
+VIZE  Regentschaften 28.6 · Rückgaben 18.6 · Putsche 3.4 · Boss-Tage in Haft 16.0 % · Kautionen 17.0
+SONST  Legenden 12.8 · Ultra-Besitzer 1.3 · Exklusiv-Geschäfte 23.9 · Pink-Slip 23.3 · Promi-Verträge 16.6 · Bieterkriege 11.2
+PRESTIGE  Stufe: Ø erreicht pro Spiel · Median-Tag des Aufstiegs (nur Aufstiege während des Spiels)
+  L2 Clique          13.1 × · Median Tag 2
+  L3 Crew            13.0 × · Median Tag 2
+  L4 Bande           13.0 × · Median Tag 39
+  L5 Gang            13.0 × · Median Tag 66
+  L6 Familie         12.8 × · Median Tag 104
+  L7 Organisation    11.2 × · Median Tag 173
+  L8 Kartell          5.7 × · Median Tag 244
+  L9 Syndikat         1.0 × · Median Tag 265
+  L10 Imperium         0.3 × · Median Tag 261
+  Syndikat erreicht: 7.7 % der Gangs · Imperium: 2.4 % · Prestige-Schätze/Spiel 96.1
+EVENTS  Trophäen pro 200 Tage: 37.6 (kopfgeld 1.7 · g_vipsyndicate 1.1 · g_block404 1.4 · pink 3.0 · c_jagd 1.3 · g_cuervos 1.3 · c_box 1.6 · g_saints 1.2 · g_gleiswlfe 1.1 · c_tresor 1.3 · auktion 3.0 · g_drachen 1.2 · g_docker 1.3 · g_schattenbande 1.3 · g_bluthnde 1.3 · c_markt 0.8 · c_poker 1.3 · g_kings 1.3 · g_capitalcrime 1.3 · gala 1.4 · fest 0.9 · revier 1.7 · g_oni 1.3 · c_kunst 1.3 · c_maske 1.1 · g_zaren 1.1 · c_schmuggel 1.3)
+TROPHÄEN-STUFEN (t48u–t50u)  Ende Ø/Spiel: Bronze 55.2 · Silber 1.1 · Gold 0.1 · Kristall 0.0 · Wiederholungssiege 9.6 · Dynastien 0.8 · Ersatzpreise 14.4 · Schatz-Rückgewinne 0.0
+  Top-Gang hält 18.4 % aller Trophäen · Trophäen-Bonus Ø +0.9 Respekt je Gang · Ersatzpreise 0.10 % der Einnahmen
+PROMIS  Tode 2.8 (Gewalt 1.9 · natürlich 0.9) · Verhaftungen 7.0 · Angeschossen 1.3 · Comebacks 1.6 · Kriege wegen Promi-Mord 0.1  (je 300 Tage)
+WARENROUTEN  Konvois/Tag 2.95 · Anteil an Gang-Einnahmen 21.7 % · Überfälle 4.6 % · abgewehrt 10.0 % · Beschlagnahmt 4.9 % · Bestechung 178 · Zoll/Konvoi 0.93 · Sonderkonvois 32
+COUPS  gestartet 123 (0.77 je 30 Tage stadtweit, groß 95) · durchgeführt 101 · voll 42 (41.6 %) · teil 21 · Festnahme 25 · Blutbad 13 · Abbruch 12 · Ø Chance 56.5 %
+  Beute Vollerfolg Ø 16.6 Tage Gang-Einnahmen (Teil 8.7) · Crew: Kaution 1 · Warten 0 · Ersetzen 2 · Schweigen 0 · Singen 1 · Tote 24 · Verrat 3 · Kronzeugen 1 · Luxus-Verdacht 291 · Rache 2
+KASSE  Ø Gang-Kasse Tag 150: 75681 $ (Referenz 85 000 $; v0.9-final auf denselben Seeds: 67 181 $) · Gang-Tage mit leerer Kasse 0.13 % · Top-Gang Ø 12.3 % der Blöcke / 23.4 % des Gang-Geldes
+ZIELE:
+  ✓ Kriege pro Spiel: 30.1 (Ziel 12–40)
+  ✓ Anführer-Morde ohne Kriegserklärung: 0 (Ziel 0–0) [HART]
+  ✓ Stromausfall-Zustand im Spielstand: 0 (Ziel 0–0) [HART]
+  ✓ Groll-Kriegserklärungen pro Spiel: 20.1 (Ziel 4–22)
+  ✓ Ø Dauer Scharmützel (Tage): 11.6 (Ziel 5–30)
+  ✗ Dauer sinkt mit Eskalation (Scharmützel > Fehde > Totaler Krieg): 0 (Ziel 1–1)
+  ✓ Boss-Tage in Haft (%): 16 (Ziel 5–25)
+  ✓ Lebende Gangs am Ende: 13 (Ziel 7–14)
+  ✓ Gangs im Minus (%): 0 (Ziel 0–15)
+  ✓ Putsche pro Spiel: 3.4 (Ziel 1–12)
+  ✓ Promi-Verträge pro Spiel: 16.6 (Ziel 3–40)
+  ✓ Syndikat-Anteil der Gangs (%): 7.7 (Ziel 3–35)
+  ✓ Imperium-Anteil der Gangs (%): 2.4 (Ziel 0–12)
+  ✓ Top-Gang-Anteil aller Trophäen (%): 18.4 (Ziel 0–35)
+  ✓ Trophäen-Bonus Respekt je Gang (Skala 0–100): 0.9 (Ziel 0–8)
+  ✓ Ersatzpreise Anteil Einnahmen (%): 0.1 (Ziel 0–1)
+  ✓ Trophäen pro 200 Tage: 37.6 (Ziel 15–45)
+  ✓ Promi-Tode pro 300 Tage: 2.8 (Ziel 1.5–5)
+  ✓ Promi-Verhaftungen pro 300 Tage: 7 (Ziel 3–10)
+  ✓ Coups: Vollerfolg-Quote (%): 41.6 (Ziel 35–50) [HART]
+  ✓ Coups je 30 Tage stadtweit (1 pro 30–50 Tage): 0.8 (Ziel 0.6–1) [HART]
+  ✓ Coup-Beute Vollerfolg Ø (Tage Einnahmen, 2–4 Wochen): 16.6 (Ziel 14–28) [HART]
+  ✓ Routen-Anteil an Gang-Einnahmen (%): 21.7 (Ziel 15–25) [HART]
+  ✓ Große Coups unter Gang-Stufe 4: 0 (Ziel 0–0) [HART]
+  ✓ Tage mit >1 laufendem Coup je Gang: 0 (Ziel 0–0) [HART]
+  ✓ Gang-Kasse Tag 150 vs. v0.9 (85k, ±20 %): 75680.5 (Ziel 68000–102000) [HART]
+  ✓ Gang-Tage mit leerer Kasse (%): 0.1 (Ziel 0–3) [HART]
+  ✓ Kein Durchmarsch: Top-Gang-Anteil Blöcke (%): 12.3 (Ziel 0–30) [HART]
+  ✓ Kein Durchmarsch: Top-Gang-Anteil Geld (%): 23.4 (Ziel 0–35) [HART]

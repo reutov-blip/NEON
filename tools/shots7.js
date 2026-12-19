@@ -1,0 +1,30 @@
+// v0.7 Screenshots: NODE_PATH=/tmp/pt/node_modules node tools/shots7.js [filter]
+const puppeteer = require('puppeteer-core');
+const OUT = '/workspace/neon-syndikat/screenshots/v0.7/'; const BASE = 'file:///workspace/neon-syndikat/web/index.html?seed=4242&pause=1&';
+const ONLY = process.argv[2] || '';
+(async () => {
+  const b = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox', '--allow-file-access-from-files', '--autoplay-policy=no-user-gesture-required'] });
+  const p = await b.newPage(); await p.setViewport({ width: 915, height: 412, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
+  const errs = []; p.on('pageerror', e => errs.push('PAGEERR ' + e.message)); p.on('console', m => { if (m.type() === 'error') errs.push('CONSOLE ' + m.text()); });
+  const W = ms => new Promise(r => setTimeout(r, ms));
+  const shot = async (name, qs, wait, fn) => { if (ONLY && !name.includes(ONLY)) return; await p.goto(BASE + qs); await W(wait || 4500); if (fn) { await p.evaluate(fn); await W(900); } await p.screenshot({ path: OUT + name }); console.log(name); };
+  await p.goto(BASE + 'demo=60'); await W(1500);
+  const info = await p.evaluate(() => { const S = window.__game(); const f = pr => { const c = S.cells.find(pr); return c ? [c.x, c.y] : null; };
+    return { blk: f(c => c.poi && c.poi.blk && c.q === 'Altstadt') || f(c => c.poi && c.poi.blk), blk2: f(c => c.poi && c.poi.blk && c.q === 'Klein-Havanna') || f(c => c.poi && c.poi.blk), blk3: f(c => c.poi && c.poi.blk && c.q === 'Chinatown') }; });
+  const at = (xy, z) => 'sel=' + xy[0] + '.' + xy[1] + '&z=' + (z || 2.2) + '&cx=' + xy[0] + '&cy=' + xy[1];
+  await shot('01-strassenbloecke-altstadt.png', 'demo=60&t=0.9&' + at(info.blk, 2.4));
+  await shot('02-strassenblock-havanna.png', 'demo=60&t=0.88&' + at(info.blk2, 2.6));
+  if (info.blk3) await shot('03-strassenblock-chinatown.png', 'demo=60&t=0.92&' + at(info.blk3, 2.6));
+  await shot('04-gang-schaetze.png', 'demo=220&view=gangimp&tres=1', 3500);
+  await shot('05-charakter-beute.png', 'demo=220&view=char&loot=1', 3500);
+  await shot('06-kriegsarchiv-gruende.png', 'demo=260&view=war', 3500);
+  await shot('07-beziehungsnetz-wappen.png', 'demo=120&view=net', 3500);
+  await shot('08-entscheidung-raub.png', 'demo=80&view=dec&k=gd_all_raub', 3000);
+  await shot('09-entscheidung-tribut.png', 'demo=150&view=dec&k=gd_all_tribut', 3000);
+  await shot('10-entscheidung-faberge.png', 'demo=80&view=dec&k=gd_za_faberge', 3000);
+  await shot('11-zeitung-schatzraub.png', 'demo=260&view=tpaper&t=Schatzraub', 3500);
+  await shot('12-zeitung-gala.png', 'demo=200&view=tpaper&t=Gala der Unterwelt', 3500);
+  await shot('13-zeitung-kriegsbeginn.png', 'demo=200&view=warpaper&t=Kriegsbeginn', 3500);
+  await shot('14-luxus-der-gang.png', 'demo=260&view=gangimp&gid=3', 3500, () => { const el = [...document.querySelectorAll('.sect')].find(x => x.textContent.startsWith('LUXUS DER GANG')); if (el) el.scrollIntoView({ block: 'start' }); });
+  console.log('Fehler:', errs.length, errs.slice(0, 5).join('\n')); await b.close();
+})();

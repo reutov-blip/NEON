@@ -1,0 +1,68 @@
+{
+ "leerlauf": {
+  "task": 994.7,
+  "script": 125.7,
+  "layout": 5,
+  "style": 2.3,
+  "fps": 49.8,
+  "drawMs": 2.48,
+  "layouts": 49.6,
+  "styles": 49.6
+ },
+ "lauf1x": {
+  "task": 994.2,
+  "script": 126.4,
+  "layout": 5.3,
+  "style": 2.5,
+  "fps": 48.6,
+  "drawMs": 2.53,
+  "layouts": 48.4,
+  "styles": 48.6
+ },
+ "lauf4x": {
+  "task": 989.8,
+  "script": 117.7,
+  "layout": 5.8,
+  "style": 2.5,
+  "fps": 48.8,
+  "drawMs": 2.34,
+  "layouts": 48.7,
+  "styles": 48.7
+ },
+ "lauf16x": {
+  "task": 994.8,
+  "script": 124.3,
+  "layout": 5.9,
+  "style": 2.6,
+  "fps": 48.6,
+  "drawMs": 2.38,
+  "layouts": 48.4,
+  "styles": 48.4
+ },
+ "overlay": {
+  "task": 993.7,
+  "script": 112,
+  "layout": 4.9,
+  "style": 2.3,
+  "fps": 46.4,
+  "drawMs": 2.4,
+  "layouts": 46.2,
+  "styles": 46.2
+ },
+ "hinterg": {
+  "task": 996,
+  "script": 121.3,
+  "layout": 5.8,
+  "style": 2.4,
+  "fps": 46.5,
+  "drawMs": 2.45,
+  "layouts": 46.4,
+  "styles": 46.4
+ },
+ "resume": 73,
+ "hidpi4x": {
+  "task": 999,
+  "fps": 11.8,
+  "perFrame": 84.3
+ }
+}

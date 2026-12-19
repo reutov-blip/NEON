@@ -1,0 +1,25 @@
+leerlauf   Haupt-Thread    4.8 ms/s · Script      1 · Layout     0 · Style   0.3 · Frames     0/s à 0 ms · Reflows 0/s
+lauf1x     Haupt-Thread  193.4 ms/s · Script   83.3 · Layout   1.1 · Style   1.2 · Frames    30/s à 2.69 ms · Reflows 7.5/s
+lauf4x     Haupt-Thread  208.6 ms/s · Script  111.9 · Layout     1 · Style     1 · Frames  30.1/s à 3.66 ms · Reflows 7.5/s
+lauf16x    Haupt-Thread  382.8 ms/s · Script  250.8 · Layout   1.6 · Style   1.5 · Frames  29.8/s à 8.16 ms · Reflows 7.8/s
+overlay    Haupt-Thread    2.2 ms/s · Script    0.3 · Layout     0 · Style   0.2 · Frames     0/s à 0 ms · Reflows 0/s
+hinterg    Haupt-Thread    1.3 ms/s · Script    0.6 · Layout     0 · Style     0 · Frames     0/s à 0 ms · Reflows 0/s
+Zurück im Vordergrund: 45 Frames in 1,5 s
+lauf4x-akku Haupt-Thread  161.6 ms/s · Script   74.4 · Layout   0.8 · Style   0.2 · Frames  20.1/s à 3.55 ms · Reflows 4/s
+lauf4x-hoch Haupt-Thread  541.1 ms/s · Script  147.9 · Layout   1.1 · Style   1.9 · Frames  58.5/s à 2.36 ms · Reflows 4.5/s
+hidpi4x      683.7 ms/s · 29.8 Frames/s · 23 ms je Frame
+hidpi4x-akku 298.6 ms/s · 19.8 Frames/s · 15.1 ms je Frame
+Auto-Drosselung auf überlastetem Gerät (70 ms Zusatzlast je Frame): aktiv
+ok   Leerlauf: 4.8 ms/s Haupt-Thread (vorher 994.7), 0 Frames/s (vorher 49.8)
+ok   lauf1x: −81 % Render+Script-Zeit (994.2 → 193.4 ms/s), Frames 48.6 → 30/s
+ok   lauf4x: −79 % Render+Script-Zeit (989.8 → 208.6 ms/s), Frames 48.8 → 30.1/s
+ok   lauf16x: −62 % Render+Script-Zeit (994.8 → 382.8 ms/s), Frames 48.6 → 29.8/s
+ok   FPS-Deckel Standard 30: 30.1/s (vorher 48.8)
+ok   Hohe Qualität: 58.5 Frames/s, 541.1 ms/s
+ok   HiDPI-Handy: 84.3 → 23 ms je Frame (DPR-Deckel 2), Akku: 15.1 ms
+ok   Auto-Drosselung greift bei dauerhaft zu langsamen Frames
+ok   Akku-Modus: 20.1 Frames/s, 161.6 ms/s
+ok   Vollbild-Overlay: Karte pausiert (0 Frames/s, 2.2 ms/s, vorher 993.7)
+ok   Hintergrund (document.hidden): 0 Frames/s, 1.3 ms/s
+ok   Nach Rückkehr läuft das Rendern wieder (45 Frames)
+ALLE PERF-SCHWELLEN OK

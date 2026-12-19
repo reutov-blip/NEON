@@ -1,0 +1,30 @@
+v1.3 Balance – 8 Spiele × 300 Tage
+
+✓ [HART] Paten-Entscheidungen alle … Tage: 4.33  (Ziel 3–5.5)
+✓ [HART] Nachfolgen pro Spiel: 5.88  (Ziel 2–25)
+✗ davon Blutlinie: 0.15  (Ziel 0.15–0.7)
+✗ Nachfolgekrisen pro Spiel: 0.38  (Ziel 0.5–6)
+✓ Ambitionen neu pro Spiel: 39.75  (Ziel 20–70)
+✓ [HART] Ambitionen Erfolgsquote: 0.55  (Ziel 0.25–0.6)
+✓ Kompromat gesammelt pro Spiel: 28.75  (Ziel 12–60)
+✓ Kompromat eingesetzt pro Spiel: 19.50  (Ziel 6–40)
+✓ Kriegsziel direkt erreicht (Anteil): 0.22  (Ziel 0.06–0.3)
+✓ Kriegsziel erreicht inkl. Sieg (Anteil): 0.22  (Ziel 0.1–0.45)
+✓ [HART] Kriegsziel erreicht inkl. Sieg & Siegfrieden (Anteil, v1.4-Ziel 25–35 %): 0.32  (Ziel 0.22–0.38)
+✓ Kriegsziele aufgegeben (Anteil): 0.06  (Ziel 0.02–0.3)
+✓ [HART] Ären pro Spiel: 2.13  (Ziel 2–4)
+✓ Gang der Ära wiederholt (pro Spiel): 0.13  (Ziel 0–1.5)
+✓ Großprojekte begonnen pro Spiel: 6.25  (Ziel 3–16)
+✓ [HART] Großprojekte fertig pro Spiel: 4.25  (Ziel 2–5)
+✓ Sabotage pro Spiel: 3.38  (Ziel 0.5–12)
+✓ Kriege pro Spiel (300 T): 33.50  (Ziel 15–60)
+✓ [HART] Ticker-Anteil v1.3-Meldungen: 0.01  (Ziel 0–0.12)
+✓ [HART] Größte Gang Blockanteil (Snowball): 0.10  (Ziel 0–0.3)
+✓ Ruhm-Anteil der Ruhmreichsten: 0.22  (Ziel 0–0.35)
+✓ [HART] Gangs am Ende lebend: 13.00  (Ziel 9–13)
+✓ Ø Kasse Tag 150: 70282.61 $  (Ziel 50000–120000)
+✗ Max. Dynastie-Generationen: 1.38  (Ziel 1.5–5)
+
+Roh: {"ambN":39.8,"ambOk":12.5,"goals":33.5,"pate":66.9,"kids":15,"goalPeace":3.5,"projStart":6.3,"kompN":28.8,"kompUse":19.5,"kompPay":14.3,"projDone":4.3,"succFremd":5,"eraWin":2.1,"eras":2.1,"ambFail":10.3,"kompPeace":3.6,"goalAb":2,"goalOk":7.3,"projSab":3.4,"wars":33.5,"kompTurn":1.6,"projConq":0.1,"crisis":0.4,"crisisR":0.1,"succBlut":0.9,"projLost":0.3,"crisisH":0.3,"goalWin":0.1}
+
+Alle harten Ziele erfüllt.

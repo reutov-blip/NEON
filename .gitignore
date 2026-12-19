@@ -1,0 +1,30 @@
+# Build- und Ausgabeordner
+build/
+dist/
+tmp/
+screenshots/
+node_modules/
+# Backups und große Pakete
+*.tgz
+*.tar.gz
+*.zip
+*.apk
+*.aab
+# Schlüssel
+*.keystore
+*.jks
+build-aab/
+
+node_modules/
+dist/
+build/
+.gradle/
+*.apk
+*.aab
+*.keystore
+*.jks
+.env*
+local.properties
+keystore.properties
+screenshots/
+tmp/

@@ -1,0 +1,36 @@
+Seed 1 fertig
+Seed 2 fertig
+Seed 3 fertig
+Seed 4 fertig
+Seed 5 fertig
+Seed 6 fertig
+Seed 7 fertig
+Seed 8 fertig
+Seed 9 fertig
+Seed 10 fertig
+Seed 11 fertig
+Seed 12 fertig
+BALANCE v1.4 · 12 Seeds × 300 Tage
+ARSENAL  seltene Waffen 2.1 % · Händler-Käufe 161.5/Spiel, davon kleine Gangs 0 % · Diebstähle 3.2 · Waffenkonvoi-Coups 1.2 · Legendäre im Umlauf 2.2 · Kampfwert Ø 1.00 (kleine Gangs 1.01) · Waffen-Hitze Ø +0.45/Tag
+SCHWARZMARKT  Auktionen 6.1/Spiel (Abstand Ø 39.7 Tage) · Aufträge 35.8/Spiel · Geheimangebote verkauft 0.4 · Militärdepot-Legenden 0.1 · legendäre Konvoi-Ladungen 1.1 · Spezialisierung 75.5 % der Gangs · Vertrauen Stufe 1–5: 71 % / 7.8 % / 7.7 % / 7.3 % / 6.1 % · Kasse Median 133558 $
+STADT    Wahlen 5 (Law & Order 53.3 %) · Presse-Barometer 1 · Krisen/Übernahmen/neue Gangs 0 · erster Krieg Median Tag 11 · Top-Gang Blöcke 10.1 %
+ZIELE:
+  ✓ Seltene Waffen (MP/Sturm/Scharfschütze/Spreng/MG) Anteil %: 2.1 (Ziel 1–15) [HART]
+  ✓ Schwarzmarkt-Käufe pro Spiel: 161.5 (Ziel 60–600) [HART]
+  ✓ Legendäre im Umlauf (selten, keine Doppelten): 2.2 (Ziel 0.5–6) [HART]
+  ✓ Auktionen: Abstand Ø Tage: 39.7 (Ziel 25–65) [HART]
+  ✓ Auktionen pro Spiel: 6.1 (Ziel 2–9)
+  ✓ Händler-Aufträge pro Spiel: 35.8 (Ziel 15–120) [HART]
+  ✓ Spezialisierung: Gangs mit klarem Stammhändler %: 75.5 (Ziel 20–90) [HART]
+  ✓ Blutsbrüder-Anteil (Stufe 5) %: 6.1 (Ziel 0.5–20) [HART]
+  ✓ Fremde-Anteil (Stufe 1) %: 71.0 (Ziel 25–85)
+  ✓ Kasse Median je Gang $: 133558.0 (Ziel 15000–400000)
+  ✓ Kampfwert kleiner Gangs (Pistole = 1,0): 1.01 (Ziel 0.8–1.3) [HART]
+  ✓ Waffen-Hitze Ø je Gang und Tag: 0.45 (Ziel 0–0.6) [HART]
+  ✓ Wahlen pro Spiel: 5.0 (Ziel 3.5–5.5) [HART]
+  ✓ Law-&-Order-Siege %: 53.3 (Ziel 25–80) [HART]
+  ✓ Presse-Barometer-Meldungen pro Spiel: 1.00 (Ziel 0.5–20)
+  ✓ Krisen + Übernahmen + neue Gangs pro Spiel: 0.00 (Ziel 0–5) [HART]
+  ✓ Erster Krieg (Median Tag): 11.0 (Ziel 4–20) [HART]
+  ✓ Kein Durchmarsch: Top-Gang Blöcke %: 10.1 (Ziel 0–18) [HART]
+BALANCE11: alle HART-Ziele ✓

@@ -1,0 +1,12 @@
+leerlauf   Haupt-Thread      4 ms/s · Script    0.9 · Layout     0 · Style   0.3 · Frames     0/s à 0 ms · Reflows 0/s
+lauf1x     Haupt-Thread  161.4 ms/s · Script   74.4 · Layout   0.6 · Style   0.8 · Frames    30/s à 2.42 ms · Reflows 7.5/s
+lauf4x     Haupt-Thread  197.8 ms/s · Script  111.3 · Layout   0.7 · Style   0.9 · Frames    30/s à 3.64 ms · Reflows 7.5/s
+lauf16x    Haupt-Thread  381.4 ms/s · Script  240.7 · Layout   1.2 · Style   1.2 · Frames  29.6/s à 7.86 ms · Reflows 8/s
+overlay    Haupt-Thread      2 ms/s · Script    0.2 · Layout     0 · Style   0.2 · Frames     0/s à 0 ms · Reflows 0/s
+hinterg    Haupt-Thread    1.2 ms/s · Script    0.5 · Layout     0 · Style     0 · Frames     0/s à 0 ms · Reflows 0/s
+Zurück im Vordergrund: 45 Frames in 1,5 s
+lauf4x-akku Haupt-Thread  132.9 ms/s · Script   61.1 · Layout   0.7 · Style   0.2 · Frames  20.1/s à 2.97 ms · Reflows 7.7/s
+lauf4x-hoch Haupt-Thread    537 ms/s · Script  146.3 · Layout   1.8 · Style   1.9 · Frames  58.6/s à 2.31 ms · Reflows 8.3/s
+hidpi4x      452.1 ms/s · 29 Frames/s · 15.6 ms je Frame
+hidpi4x-akku 194.8 ms/s · 19.8 Frames/s · 9.8 ms je Frame
+Auto-Drosselung auf überlastetem Gerät (70 ms Zusatzlast je Frame): aktiv

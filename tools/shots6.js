@@ -1,0 +1,34 @@
+// v0.6 Screenshots: NODE_PATH=/tmp/pt/node_modules node tools/shots6.js [filter]
+const puppeteer = require('puppeteer-core');
+const OUT = '/workspace/neon-syndikat/screenshots/v0.6/'; const BASE = 'file:///workspace/neon-syndikat/web/index.html?seed=4242&pause=1&';
+const ONLY = process.argv[2] || '';
+(async () => {
+  const b = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox', '--allow-file-access-from-files', '--autoplay-policy=no-user-gesture-required'] });
+  const p = await b.newPage(); await p.setViewport({ width: 915, height: 412, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
+  const errs = []; p.on('pageerror', e => errs.push('PAGEERR ' + e.message)); p.on('console', m => { if (m.type() === 'error') errs.push('CONSOLE ' + m.text()); });
+  const W = ms => new Promise(r => setTimeout(r, ms));
+  const shot = async (name, qs, wait, fn) => { if (ONLY && !name.includes(ONLY)) return; await p.goto(BASE + qs); await W(wait || 4500); if (fn) { await p.evaluate(fn); await W(900); } await p.screenshot({ path: OUT + name }); console.log(name); };
+  await p.goto(BASE + 'demo=60'); await W(1500);
+  const info = await p.evaluate(() => { const S = window.__game(); const f = pr => { const c = S.cells.find(pr); return c ? [c.x, c.y] : null; };
+    return { hq: S.hqb.map(h => ({ gk: h.gk, x: h.x, y: h.y })), blk: f(c => c.poi && c.poi.blk && c.owner >= 0), rev: f(c => c.type === 'revier' && c.q === 'Chinatown') || f(c => c.type === 'revier'), br: f(c => c.poi && /^br_/.test(c.poi.k)), v6: f(c => c.poi && c.poi.k === 'planetarium') || f(c => c.poi && c.poi.k === 'zirkus') }; });
+  const at = (xy, z) => 'sel=' + xy[0] + '.' + xy[1] + '&z=' + (z || 2.2) + '&cx=' + xy[0] + '&cy=' + xy[1];
+  const H = k => { const h = info.hq.find(h => h.gk === k); return [h.x, h.y]; };
+  await shot('01-karte-nacht-ohne-regen.png', 'demo=60&z=0.36&t=0.93');
+  await shot('02-machtgefuege-mit-kings.png', 'demo=90&z=0.9&cx=6&cy=4&t=0.9', 4500, () => { const el = [...document.querySelectorAll('#gangs *')].find(x => x.textContent.trim() === 'Kings'); if (el) el.scrollIntoView({ block: 'center' }); });
+  await shot('03-hq-zarenhof.png', 'demo=60&t=0.9&' + at(H('Zaren')));
+  await shot('04-hq-drachenturm.png', 'demo=60&t=0.9&' + at(H('Drachen')));
+  await shot('05-hq-kronenpalast.png', 'demo=60&t=0.9&' + at(H('Kings')));
+  await shot('06-hq-von-oben.png', 'demo=60&t=0.95&z=3.6&cx=' + H('Drachen')[0] + '&cy=' + H('Drachen')[1], 3500);
+  await shot('07-zeitung-hq-gefallen.png', 'demo=60&forcehq=Bluthände&view=tpaper&t=Hauptquartier gefallen!', 3500);
+  await shot('08-zeitung-kriegsbeginn.png', 'demo=150&view=warpaper&t=Kriegsbeginn', 3500);
+  await shot('09-entscheidung-gang.png', 'demo=80&view=dec&kp=gd_', 3000);
+  await shot('10-gang-portraets.png', 'demo=60&view=gang', 3000);
+  await shot('11-charakter.png', 'demo=90&view=char', 3000);
+  await shot('12-rangliste-wappen.png', 'demo=90&view=rank', 3000);
+  await shot('13-revier.png', 'demo=60&t=0.9&' + at(info.rev));
+  await shot('14-strassenblock.png', 'demo=60&t=0.9&' + at(info.blk, 1.8));
+  if (info.v6) await shot('15-ort-neu.png', 'demo=60&t=0.9&' + at(info.v6));
+  if (info.br) await shot('16-bruecke.png', 'demo=60&t=0.9&' + at(info.br));
+  await shot('17-musik-optionen.png', 'demo=60', 3500, () => { document.querySelector('#btnMenu').click(); const m = document.querySelector('.musicbox'); if (m) m.scrollIntoView({ block: 'center' }); });
+  console.log('Fehler:', errs.length, errs.slice(0, 5).join('\n')); await b.close();
+})();

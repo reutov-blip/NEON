@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#07070c">
+<title>NEON/SYNDIKAT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="map"></canvas>
+  <div id="mood"></div>
+  <div id="vignette"></div>
+
+  <div id="top">
+    <div class="logo">NEON<b>/</b>SYNDIKAT</div>
+    <div class="chip"><span class="stack"><span class="k">Tag</span><span class="v" id="hDay">1</span></span><span class="stack"><span class="k">Uhrzeit</span><span class="v" id="hTime">00:00</span></span><i data-i="moon" id="hMoon"></i></div>
+    <div class="chip speed" id="speed"><button data-s="0" data-i="pause" title="Pause"></button><button data-s="1" class="x4" title="1 Minute = 1 Tag">1×</button><button data-s="2" class="x4" title="30 s = 1 Tag">2×</button><button data-s="4" class="x4" title="15 s = 1 Tag">4×</button><button data-s="8" class="x4" title="7,5 s = 1 Tag">8×</button><button data-s="16" class="x4" title="3,75 s = 1 Tag">16×</button></div>
+    <div class="spacer"></div>
+    <button class="chip topbtn" id="btnPate" title="Paten-Büro. Die erste kleine Zeile ist die Ära und ihre Resttage, nicht dein Geld. Darunter steht die Paten-Kasse."><span class="ic" data-i="crown"></span><span class="pt2"><b>Pate</b><small class="erah"></small><small class="pkasse">Kasse –</small></span><b class="cbadge hidden" id="pateN"></b></button>
+    <button class="chip topbtn" id="btnEvt" title="Events & Auszeichnungen – laufende Wettbewerbe"><span class="ic" data-i="calendar-clock"></span><span class="evh">Events</span></button>
+    <button class="chip topbtn" id="btnVip" title="Berühmtheiten & Polizei – Stars und Beamte der Stadt"><span class="ic" data-i="star"></span><span>Promis</span></button>
+    <button class="chip topbtn" id="btnCoup" title="Coups – geplante Raubzüge der Gangs"><span class="ic" data-i="vault"></span><span>Coups</span><b class="cbadge hidden" id="coupN"></b></button>
+    <button class="chip topbtn" id="btnRoute" title="Routen – Warenkonvois der Gangs"><span class="ic" data-i="truck"></span><span>Routen</span><b class="cbadge hidden" id="routeN"></b></button>
+    <div class="chip" id="hStatus"></div>
+  </div>
+
+  <div class="panel" id="feed">
+    <div class="ph"><span class="live"></span>LIVE-TICKER</div>
+    <div id="feedChips"><button data-ff="live" class="on" title="Die wichtigsten Meldungen des Tages">Live</button><button data-ff="krieg">Krieg</button><button data-ff="story">Geschichten</button><button data-ff="coup" title="Coups, Konvoi-Überfälle & Beschlagnahmungen">Coups</button><button data-ff="alle" title="Alle Meldungen">Alle</button></div>
+    <div id="feedList"></div>
+  </div>
+
+  <div class="panel" id="gangs">
+    <div class="ph">MACHTGEFÜGE<small>BLOCKS</small></div>
+    <div id="gangList"></div>
+  </div>
+
+  <div id="tip" class="hidden"></div>
+  <div id="pickHint" class="hidden"></div>
+
+  <div id="tray" class="hidden"></div>
+  <div id="liveEdge" aria-hidden="true"></div>
+  <div id="tools"></div>
+
+  <div id="side">
+    <button class="sq" id="btnFeed" data-i="list" title="Ticker"></button>
+    <button class="sq" id="btnNet" data-i="network" title="Beziehungsnetz"></button>
+    <button class="sq" id="btnRank" data-i="trophy" title="Rangliste"></button>
+    <button class="sq" id="btnNews" data-i="newspaper" title="Stadtarchiv"></button>
+    <button class="sq" id="btnWar" data-i="swords" title="Kriege &amp; Verhandlungen"></button>
+    <button class="sq gear" id="btnMenu" data-i="settings" title="Einstellungen" aria-label="Einstellungen"></button>
+  </div>
+
+  <!-- Overlays -->
+  <div class="overlay hidden" id="ovPate"></div>
+  <div class="overlay hidden" id="ovGang"></div>
+  <div class="overlay hidden" id="ovCoup"></div>
+  <div class="overlay hidden" id="ovConv"></div><div class="overlay hidden" id="ovRoute"></div>
+  <div class="overlay hidden" id="ovNet"></div>
+  <div class="overlay hidden" id="ovArsenal"></div>
+  <div class="overlay hidden" id="ovEvent"></div>
+  <div class="overlay hidden" id="ovRank"></div>
+  <div class="overlay hidden" id="ovChar"></div>
+  <div class="overlay hidden" id="ovNews"></div>
+  <div class="overlay hidden" id="ovWar"></div>
+  <div class="overlay hidden" id="ovMenu"></div>
+  <div class="overlay hidden" id="ovDec"></div>
+  <div class="overlay hidden" id="ovStart"></div>
+  <div class="overlay hidden" id="ovHof"></div>
+  <div class="overlay hidden" id="ovPolice"></div>
+  <div class="overlay hidden" id="ovVip"></div>
+  <div class="overlay hidden" id="ovEvt"></div>
+  <div class="overlay hidden" id="ovRec"></div>
+  <div id="coupLive" class="hidden"></div>
+  <div id="toast" class="hidden"></div>
+</div>
+<script src="icons.js"></script>
+<script src="por.js"></script>
+<script src="art.js"></script>
+<script src="audio.js"></script>
+<script src="texts.js"></script>
+<script src="gdec.js"></script>
+<script src="ndec.js"></script>
+<script src="vipx.js"></script>
+<script src="evx.js"></script>
+<script src="blk.js"></script>
+<script src="lux.js"></script>
+<script src="nicks.js"></script>
+<script src="vgdec.js"></script>
+<script src="bizx.js"></script>
+<script src="heads.js"></script>
+<script src="ops.js"></script>
+<script src="audienz.js"></script>
+<script src="paten.js"></script>
+<script src="gchron.js"></script>
+<script src="arms.js"></script>
+<script src="fahrzeuge.js"></script>
+<script src="pate.js"></script><script src="bruecken.js"></script>
+<script src="macht.js"></script>
+<script src="sim.js"></script>
+
+<script src="lz.js"></script>
+<script src="ortlook.js"></script>
+<script src="ortlook_viertel.js"></script>
+<script src="k28.js"></script><script src="k29.js"></script><script src="ui.js"></script>
+</body>
+</html>
